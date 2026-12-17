@@ -1,7 +1,5 @@
 'use client'
 import Image from "next/image";
-import { Clock3 } from "lucide-react";
-import { div } from "motion/react-client";
 import Link from "next/link";
 import { motion } from "motion/react";
 

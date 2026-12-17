@@ -187,7 +187,7 @@ export default function Page() {
               <div className="text-sm">
                 <span className="text-gray-500">Outbound selected: </span>
                 <span className="font-medium" style={{ color: '#003069' }}>
-                  {selectedOutbound?.flights?.[0]?.airline} · ₹{selectedOutbound?.price?.toLocaleString('en-IN')}
+                  {selectedOutbound?.flights?.[0]?.airline} · AED {selectedOutbound?.price?.toLocaleString('en-IN')}
                 </span>
               </div>
               <button onClick={handleBackToOutbound} className="text-sm underline" style={{ color: '#0d7fd6' }}>

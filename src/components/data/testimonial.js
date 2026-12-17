@@ -4,7 +4,7 @@ export const testimonials = [
     name: "Aarav Sharma",
     location: "Delhi, India",
     review:
-      "Nyla Travels made our Dubai trip completely hassle-free. Everything was perfectly organized.",
+      "GoldCoast Tourism made our Dubai trip completely hassle-free. Everything was perfectly organized.",
   },
   {
     id: 2,

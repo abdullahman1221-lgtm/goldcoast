@@ -74,9 +74,9 @@ html.lenis body {
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary:#003069;
+  --primary:#FFB21C;
   --primary-foreground: #ffffff;
-  --secondary: #0d7fd6;
+  --secondary: #1F4B7A;
   --secondary-foreground: #ffffff;
   --muted: #f5f9ff;
   --muted-foreground: #64748b;
@@ -105,7 +105,7 @@ html.lenis body {
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
+  --background: #F5F7FA;
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);
   --card-foreground: oklch(0.985 0 0);

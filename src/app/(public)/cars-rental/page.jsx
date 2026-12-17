@@ -5,10 +5,10 @@ import { Suspense } from "react"
 import SearchInput from "@/components/admin/SearchInput"
 
 export const metadata = {
-  title: "Car Rental | Nyla Travels",
+  title: "Car Rental | Goldcoast Tourism L.L.C",
 
   description:
-    "Rent a car with Nyla Travels. Choose from economy, SUV, luxury, and family cars at affordable prices with flexible daily, weekly, and monthly rental options.",
+    "Rent a car with Goldcoast Tourism L.L.C. Choose from economy, SUV, luxury, and family cars at affordable prices with flexible daily, weekly, and monthly rental options.",
 
   keywords: [
     "Car Rental",
@@ -20,7 +20,7 @@ export const metadata = {
     "Monthly Car Rental",
     "Dubai Car Rental",
     "UAE Car Rental",
-    "Nyla Travels",
+    "Goldcoast Tourism L.L.C",
   ],
 
   alternates: {
@@ -28,27 +28,27 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Car Rental | Nyla Travels",
+    title: "Car Rental | Goldcoast Tourism L.L.C",
     description:
-      "Book affordable car rentals with Nyla Travels. Economy, SUV, luxury, and family cars available.",
-    url: "https://nylatravels.com/car-rental",
-    siteName: "Nyla Travels",
+      "Book affordable car rentals with Goldcoast Tourism L.L.C. Economy, SUV, luxury, and family cars available.",
+    url: "https://goldcoasttourisms.com/car-rental",
+    siteName: "Goldcoast Tourism L.L.C",
     type: "website",
     images: [
       {
         url: "/og-car-rental.png",
         width: 1200,
         height: 630,
-        alt: "Car Rental - Nyla Travels",
+        alt: "Car Rental - Goldcoast Tourism L.L.C",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Car Rental | Nyla Travels",
+    title: "Car Rental | Goldcoast Tourism L.L.C",
     description:
-      "Find the perfect rental car with Nyla Travels at competitive prices.",
+      "Find the perfect rental car with Goldcoast Tourism L.L.C at competitive prices.",
     images: ["/og-car-rental.png"],
   },
 
@@ -70,17 +70,17 @@ async function page({ searchParams }) {
     serviceType: "Car Rental",
 
     description:
-      "Rent economy, SUV, luxury, and family cars with Nyla Travels. Flexible daily, weekly, and monthly car rental services at competitive prices.",
+      "Rent economy, SUV, luxury, and family cars with Goldcoast Tourism L.L.C. Flexible daily, weekly, and monthly car rental services at competitive prices.",
 
-    url: "https://nylatravels.com/car-rental",
+    url: "https://goldcoasttourisms.com/car-rental",
 
-    image: "https://nylatravels.com/og-car-rental.png",
+    image: "https://goldcoasttourisms.com/og-car-rental.png",
 
     provider: {
       "@type": "TravelAgency",
-      name: "Nyla Travels",
-      url: "https://nylatravels.com",
-      logo: "https://nylatravels.com/NylaTravels.png",
+      name: "Goldcoast Tourism L.L.C",
+      url: "https://goldcoasttourisms.com",
+      logo: "https://goldcoasttourisms.com/goldcoast.png",
       telephone: "+919213909942",
     },
 

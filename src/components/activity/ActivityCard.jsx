@@ -51,7 +51,7 @@ export default function ActivityCard({ activity }) {
                     <div>
                         <p className="text-xs text-gray-400">Starting From</p>
                         <p className="text-lg font-bold text-gray-900">
-                            INR {price?.toLocaleString()}
+                            AED {price?.toLocaleString()}
                         </p>
                     </div>
 

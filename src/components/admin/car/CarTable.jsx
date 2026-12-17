@@ -70,7 +70,7 @@ export default function CarTable({ cars }) {
 
                 <td className="p-3">
                   <span className="font-medium">
-                    ₹{car?.rentDay?.price}
+                    AED {car?.rentDay?.price}
                   </span>
                   <span className="block text-xs text-gray-500">
                     {car?.rentDay?.km}/km
@@ -79,14 +79,14 @@ export default function CarTable({ cars }) {
 
                 <td className="p-3">
                   <span className="font-medium">
-                    ₹{car?.rentWeek?.price}
+                    AED {car?.rentWeek?.price}
                   </span>
                   <span className="block text-xs text-gray-500">
                     {car?.rentWeek?.km}/km
                   </span>
                 </td>
 
-                <td className="p-3 font-medium">₹{car.deposit}</td>
+                <td className="p-3 font-medium">AED {car.deposit}</td>
 
                 <td className="p-3">
                   <div className="flex justify-center gap-2">

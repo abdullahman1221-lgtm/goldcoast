@@ -9,13 +9,13 @@ import FAQ from "@/components/home/FAQ";
 import Customise from "@/components/home/Customise";
 
 export const metadata = {
-  title: "Nyla Travels | Flights, Hotels, Visa, Car Rental & Holiday Packages",
+  title: "Goldcoast Tourism L.L.C | Flights, Hotels, Visa, Car Rental & Holiday Packages",
 
   description:
-    "Nyla Travels offers flight booking, hotel reservations, visa services, holiday packages, airport assistance, car rental, and travel activities at competitive prices.",
+    "Goldcoast Tourism L.L.C offers flight booking, hotel reservations, visa services, holiday packages, airport assistance, car rental, and travel activities at competitive prices.",
 
   keywords: [
-    "Nyla Travels",
+    "Goldcoast Tourism L.L.C",
     "Travel Agency",
     "Flight Booking",
     "Hotel Booking",
@@ -32,25 +32,25 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Nyla Travels | Your Trusted Travel Partner",
+    title: "Goldcoast Tourism L.L.C | Your Trusted Travel Partner",
     description:
-      "Book flights, hotels, visa services, holiday packages, airport assistance, car rentals, and travel activities with Nyla Travels.",
-    url: "https://nylatravels.com",
-    siteName: "Nyla Travels",
+      "Book flights, hotels, visa services, holiday packages, airport assistance, car rentals, and travel activities with Goldcoast Tourism L.L.C.",
+    url: "https://goldcoasttourisms.com",
+    siteName: "Goldcoast Tourism L.L.C",
     type: "website",
     images: [
       {
         url: "/og-home.png",
         width: 1200,
         height: 630,
-        alt: "Nyla Travels",
+        alt: "Goldcoast Tourism L.L.C",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Nyla Travels | Flights, Hotels & Visa Services",
+    title: "Goldcoast Tourism L.L.C | Flights, Hotels & Visa Services",
     description:
       "Your one-stop travel partner for flights, hotels, visas, holidays, airport assistance, and car rentals.",
     images: ["/og-home.png"],
@@ -67,12 +67,12 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "TravelAgency",
-    name: "Nyla Travels",
-    url: "https://nylatravels.com",
-    logo: "https://nylatravels.com/NylaTravels.svg",
-    image: "https://nylatravels.com/og-home.png",
+    name: "Goldcoast Tourism L.L.C",
+    url: "https://goldcoasttourisms.com",
+    logo: "https://goldcoasttourisms.com/goldcoast.svg",
+    image: "https://goldcoasttourisms.com/og-home.png",
     description:
-      "Book flights, visa services, car rentals, activities and airport assistance with Nyla Travels.",
+      "Book flights, visa services, car rentals, activities and airport assistance with Goldcoast Tourism L.L.C.",
     telephone: "+91 9213909942",
     address: {
       "@type": "PostalAddress",

@@ -1,4 +1,4 @@
-# ✈️ Nyla Travels
+# ✈️ GOLDCOAST TOURISM L.L.C
 
 A modern full-stack travel booking platform built with **Next.js 16**, offering flight search, holiday packages, visa information, hotels, activities, and an admin dashboard.
 
@@ -100,13 +100,13 @@ middleware.js
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/nyla-travels.git
+git clone https://github.com/yourusername/goldcoast.git
 ```
 
 Go into the project
 
 ```bash
-cd nyla-travels
+cd goldcoast 
 ```
 
 Install dependencies

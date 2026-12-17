@@ -10,7 +10,7 @@ export default async function connectDB(){
     try {
         if(cached.conn) return cached.conn
     if(!cached.promise){
-        cached.promise = mongoose.connect(URI,{dbName:"NylaTravels"})
+        cached.promise = mongoose.connect(URI,{dbName:"goldcoast"})
         // console.log('db is connected')
     }
     cached.conn = await cached.promise

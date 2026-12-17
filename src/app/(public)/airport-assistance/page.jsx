@@ -14,7 +14,7 @@ export const metadata = {
   title: "Airport Assistance",
 
   description:
-    "Book airport assistance services with Nyla Travels, including Meet & Greet, Fast Track, wheelchair assistance, VIP services, and airport support for a smooth travel experience.",
+    "Book airport assistance services with Goldcoast Tourism L.L.C, including Meet & Greet, Fast Track, wheelchair assistance, VIP services, and airport support for a smooth travel experience.",
 
   keywords: [
     "Airport Assistance",
@@ -25,7 +25,7 @@ export const metadata = {
     "Airport Concierge",
     "Airport Support",
     "Travel Assistance",
-    "Nyla Travels",
+    "Goldcoast Tourism L.L.C",
   ],
 
   alternates: {
@@ -33,11 +33,11 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Airport Assistance | Nyla Travels",
+    title: "Airport Assistance | Goldcoast Tourism L.L.C",
     description:
       "Enjoy hassle-free airport assistance with Meet & Greet, Fast Track, wheelchair assistance, and VIP airport services.",
-    url: "https://nylatravels.com/airport-assistance",
-    siteName: "Nyla Travels",
+    url: "https://goldcoasttourisms.com/airport-assistance",
+    siteName: "Goldcoast Tourism L.L.C",
     type: "website",
     images: [
       {
@@ -51,7 +51,7 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Airport Assistance | Nyla Travels",
+    title: "Airport Assistance | Goldcoast Tourism L.L.C",
     description:
       "Professional airport assistance services for a smooth and stress-free journey.",
     images: ["/og-airport-assistance.png"],
@@ -74,17 +74,17 @@ export default function page() {
     serviceType: "Airport Assistance",
 
     description:
-      "Book airport assistance services with Nyla Travels, including Meet & Greet, Fast Track, wheelchair assistance, VIP airport services, and seamless travel support.",
+      "Book airport assistance services with Goldcoast Tourism L.L.C, including Meet & Greet, Fast Track, wheelchair assistance, VIP airport services, and seamless travel support.",
 
-    url: "https://nylatravels.com/airport-assistance",
+    url: "https://goldcoasttourisms.com/airport-assistance",
 
-    image: "https://nylatravels.com/og-airport-assistance.png",
+    image: "https://goldcoasttourisms.com/og-airport-assistance.png",
 
     provider: {
       "@type": "TravelAgency",
-      name: "Nyla Travels",
-      url: "https://nylatravels.com",
-      logo: "https://nylatravels.com/NylaTravels.png",
+      name: "Goldcoast Tourism L.L.C",
+      url: "https://goldcoasttourisms.com",
+      logo: "https://goldcoasttourisms.com/goldcoast.png",
       telephone: "+919213909942",
     },
 

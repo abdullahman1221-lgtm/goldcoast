@@ -23,7 +23,7 @@ function OurMission() {
             whileInView={{opacity:1 , y:0}}
             viewport={{once:true}}
          transition={{duration:1}}
-            className='text-lg md:text-xl text-gray-700 mt-4 text-center md:text-left'>At Nyla Travels, Our mission is to deliver seamless travel experiences through reliable services, personalized holiday planning, and dedicated customer support. We strive to help every traveler explore the world with confidence by offering carefully designed travel solutions that combine convenience, value, and unforgettable memories.</motion.p>
+            className='text-lg md:text-xl text-gray-700 mt-4 text-center md:text-left'>At GoldCoast Tourism, Our mission is to deliver seamless travel experiences through reliable services, personalized holiday planning, and dedicated customer support. We strive to help every traveler explore the world with confidence by offering carefully designed travel solutions that combine convenience, value, and unforgettable memories.</motion.p>
           </div>
           <div className=' py-10  flex items-center justify-center '>
             <MotionImage

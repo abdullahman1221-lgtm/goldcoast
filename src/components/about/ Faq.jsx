@@ -1,13 +1,13 @@
 export const aboutFaqs = [
     {
         id: 1,
-        question: "What services does Nyla Travels provide?",
+        question: "What services does GoldCoast Tourism provide?",
         answer:
-            "Nyla Travels offers a complete range of travel and business support services, including holiday packages, flight bookings, hotel reservations, visa assistance, airport transfers, travel insurance guidance, and customized travel planning. We also provide document assistance, business support, and real estate guidance for clients looking to establish themselves in Dubai."
+            "GoldCoast Tourism offers a complete range of travel and business support services, including holiday packages, flight bookings, hotel reservations, visa assistance, airport transfers, travel insurance guidance, and customized travel planning. We also provide document assistance, business support, and real estate guidance for clients looking to establish themselves in Dubai."
     },
     {
         id: 2,
-        question: "Why should I choose Nyla Travels?",
+        question: "Why should I choose GoldCoast Tourism?",
         answer:
             "We focus on delivering personalized travel solutions with transparent pricing, reliable support, and exceptional customer service. Every trip is planned according to your budget, preferences, and travel goals to ensure a smooth and memorable experience from start to finish."
     },
@@ -21,7 +21,7 @@ export const aboutFaqs = [
         id: 4,
         question: "Can you help with business opportunities in Dubai?",
         answer:
-            "Yes. Nyla Travels supports entrepreneurs and professionals who are interested in exploring business opportunities in Dubai. We provide guidance, connect clients with trusted resources, and assist throughout the initial process to help them move forward with confidence."
+            "Yes. GoldCoast Tourism supports entrepreneurs and professionals who are interested in exploring business opportunities in Dubai. We provide guidance, connect clients with trusted resources, and assist throughout the initial process to help them move forward with confidence."
     },
     {
         id: 5,
@@ -43,19 +43,19 @@ export const aboutFaqs = [
     },
     {
         id: 8,
-        question: "How does Nyla Travels ensure customer satisfaction?",
+        question: "How does GoldCoast Tourism ensure customer satisfaction?",
         answer:
             "Customer satisfaction is at the heart of everything we do. We maintain clear communication, provide honest guidance, work with trusted travel partners, and offer dedicated support before, during, and after your journey to ensure the best possible experience."
     },
     {
         id: 9,
-        question: "Can Nyla Travels help with document assistance in Dubai?",
+        question: "Can GoldCoast Tourism help with document assistance in Dubai?",
         answer:
             "Yes. We provide guidance and assistance for various document-related requirements in Dubai by helping clients understand the process and connecting them with reliable service providers. Our goal is to make documentation simple, accurate, and hassle-free."
     },
     {
         id: 10,
-        question: "How can I contact Nyla Travels?",
+        question: "How can I contact GoldCoast Tourism?",
         answer:
             "You can reach us through our website, phone, WhatsApp, or email. Our friendly team is always ready to answer your questions, discuss your travel plans, and help you choose the right services based on your requirements."
     }

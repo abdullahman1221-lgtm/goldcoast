@@ -73,7 +73,7 @@ export default function ActivityTable({ activities }) {
                                 <td className="px-4 py-3 text-gray-600">{activity.category}</td>
                                 <td className="px-4 py-3 text-gray-600">{activity.duration}</td>
                                 <td className="px-4 py-3 text-right font-medium text-gray-900">
-                                    INR {activity.price?.toLocaleString()}
+                                    AED {activity.price?.toLocaleString()}
                                 </td>
                                 <td className="px-4 py-3 text-center">
                                     <span

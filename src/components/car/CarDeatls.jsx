@@ -10,15 +10,15 @@ export const generateMetadata = async ({ params }) => {
     const cars = await getCarBySlug(slug);
     if (!cars) {
         return {
-            title: "Car Not Found | Nyla Travels",
+            title: "Car Not Found | GoldCoast Tourism",
         };
     }
     const image = cars?.imageUrl?.map((img) => img.url)
 
     const data = JSON.parse(JSON.stringify(cars))
     return {
-        title: `${data.carName} | Nyla Travels`,
-        description: data.description?.slice(0, 150) || `Book ${cars.carName} with Nyla Travels`,
+        title: `${data.carName} | GoldCoast Tourism`,
+        description: data.description?.slice(0, 150) || `Book ${cars.carName} with GoldCoast Tourism`,
         keywords: [data.carName,
         data.categorie,
         data.bodyType,
@@ -29,10 +29,10 @@ export const generateMetadata = async ({ params }) => {
             canonical: `/cars/${data.slug}`,
         },
         openGraph: {
-            title: `${data.carName} | Nyla Travels`,
-            description: data.description?.slice(0, 150) || `Book ${cars.carName} with Nyla Travels`,
+            title: `${data.carName} | GoldCoast Tourism`,
+            description: data.description?.slice(0, 150) || `Book ${cars.carName} with GoldCoast Tourism`,
             url: `/cars/${data.slug}`,
-            siteName: 'Nyla Travels',
+            siteName: 'GoldCoast Tourism',
             images: [
                 {
                     url: image[0] || '/og-car-rental.png',
@@ -45,8 +45,8 @@ export const generateMetadata = async ({ params }) => {
         },
         twitter: {
             card: 'summary_large_image',
-            title: `${data.carName} | Nyla Travels`,
-            description: data.description?.slice(0, 150) || `Book ${cars.carName} with Nyla Travels`,
+            title: `${data.carName} | GoldCoast Tourism`,
+            description: data.description?.slice(0, 150) || `Book ${cars.carName} with GoldCoast Tourism`,
             images: [
                 {
                     url: image[0] || '/og-car-rental.png',
@@ -104,7 +104,7 @@ Please let me know about the availability and booking process.`;
         },
         provider: {
             "@type": "TravelAgency",
-            name: "Nyla Travels",
+            name: "GoldCoast Tourism",
             url: "https://nylatravels.com",
             logo: "https://nylatravels.com/NylaTravels.png",
         },
@@ -112,7 +112,7 @@ Please let me know about the availability and booking process.`;
         "offers": {
             "@type": "Offer",
             "url": `/cars/${car.slug}`,
-            "priceCurrency": "INR",
+            "priceCurrency": "AED ",
             "price": car.rentDay.price,
             "availability": car.isActive ? "https://schema.org/InStock" : "https://schema.org/OutOfStock"
         }
@@ -214,19 +214,19 @@ Please let me know about the availability and booking process.`;
                                                 <tr>
                                                     <td className={cellClass}>Day-basis</td>
                                                     <td className={cellClass}>{car.rentDay.km}/Km</td>
-                                                    <td className={`${cellClass} border-r-0`}>{car.rentDay.price}  INR</td>
+                                                    <td className={`${cellClass} border-r-0`}>{car.rentDay.price}  AED </td>
                                                 </tr>
                                                 <tr>
                                                     <td className={cellClass}>Weekly</td>
                                                     <td className={cellClass}>{car.rentWeek.km}/Km</td>
-                                                    <td className={`${cellClass} border-r-0`}>{car.rentWeek.price} INR</td>
+                                                    <td className={`${cellClass} border-r-0`}>{car.rentWeek.price} AED </td>
                                                 </tr>
                                             </tbody>
                                         </table>
                                     </div>
                                     <div className='flex justify-between items-center bg-emerald-200 p-3 rounded-2xl my-5'>
                                         <h4 className='text-[12px]'>Booking Price (60% Refunadable if cancel):</h4>
-                                        <p className='text-primary text-sm'>12000 INR</p>
+                                        <p className='text-primary text-sm'>12000 AED </p>
                                     </div>
                                     <div className='flex flex-col justify-between items-center gap-5 '>
                                         <Button className={'w-full text-xl py-6'}>Book Now</Button>
@@ -240,7 +240,7 @@ Please let me know about the availability and booking process.`;
                                     </div>
                                     <div className='flex justify-between items-center border-b mt-5 pb-5'>
                                         <h4>Security Deposit :</h4>
-                                        <p className='text-secondary'>{car.deposit} INR</p>
+                                        <p className='text-secondary'>{car.deposit} AED </p>
                                     </div>
 
                                 </div>
@@ -251,11 +251,11 @@ Please let me know about the availability and booking process.`;
                                     </div>
                                     <div className='flex justify-between items-center border-b mt-5 pb-5'>
                                         <h4>Additional mileage charge :</h4>
-                                        <p className='text-secondary'>5000 INR /Km</p>
+                                        <p className='text-secondary'>5000 AED  /Km</p>
                                     </div>
                                     <div className='flex justify-between items-center border-b mt-5 pb-5'>
                                         <h4>Salik / Toll Charges :</h4>
-                                        <p className='text-secondary'>125 INR</p>
+                                        <p className='text-secondary'>125 AED </p>
                                     </div>
                                     <div className='flex justify-between items-center border-b mt-5 pb-5'>
                                         <h4>Excess Claim :</h4>

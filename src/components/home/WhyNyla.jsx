@@ -58,7 +58,7 @@ function WhyNyla() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
               className="text-4xl text-secondary font-bold">
-              Why Choose Nyla Travels
+              Why Choose GoldCoast Tourism
             </motion.h2>
             <p className="mt-4 text-muted-foreground">
               From flight bookings to visa assistance, we make every

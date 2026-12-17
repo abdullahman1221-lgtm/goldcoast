@@ -16,10 +16,10 @@ export const metadata = {
   title: "About Us",
 
   description:
-    "Learn more about Nyla Travels, your trusted travel partner for flights, hotels, visa services, airport transfers, car rentals, and holiday packages worldwide.",
+    "Learn more about Goldcoast Tourism L.L.C, your trusted travel partner for flights, hotels, visa services, airport transfers, car rentals, and holiday packages worldwide.",
 
   keywords: [
-    "About Nyla Travels",
+    "About Goldcoast Tourism L.L.C",
     "Travel Agency",
     "Flights",
     "Hotels",
@@ -35,27 +35,27 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "About Nyla Travels",
+    title: "About Goldcoast Tourism L.L.C",
     description:
-      "Discover who we are and why thousands of travelers trust Nyla Travels for flights, hotels, visas, airport transfers, and holiday packages.",
-    url: "https://nylatravels.com/about",
-    siteName: "Nyla Travels",
+      "Discover who we are and why thousands of travelers trust Goldcoast Tourism L.L.C for flights, hotels, visas, airport transfers, and holiday packages.",
+    url: "https://goldcoasttourisms.com/about",
+    siteName: "Goldcoast Tourism L.L.C",
     type: "website",
     images: [
       {
         url: "/og-about.png", // 1200×630 image
         width: 1200,
         height: 630,
-        alt: "About Nyla Travels",
+        alt: "About Goldcoast Tourism L.L.C",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "About Nyla Travels",
+    title: "About Goldcoast Tourism L.L.C",
     description:
-      "Learn more about Nyla Travels and our travel services.",
+      "Learn more about Goldcoast Tourism L.L.C and our travel services.",
     images: ["/og-about.png"],
   },
 
@@ -70,13 +70,13 @@ function page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Nyla Travels",
-    url: "https://nylatravels.com",
-    logo: "https://nylatravels.com/NylaTravels.svg",
-    image: "https://nylatravels.com/og-about.png",
+    name: "Goldcoast Tourism L.L.C",
+    url: "https://goldcoasttourisms.com",
+    logo: "https://goldcoasttourisms.com/goldcoast.svg",
+    image: "https://goldcoasttourisms.com/og-about.png",
     description:
-      "Nyla Travels is a trusted travel agency offering flight booking, visa services, holiday packages, airport assistance, travel activities, and car rental services.",
-    email: "info@nylatravels.com",
+      "Goldcoast Tourism L.L.C is a trusted travel agency offering flight booking, visa services, holiday packages, airport assistance, travel activities, and car rental services.",
+    email: "info@goldcoasttourisms.com",
     telephone: "+91 9213909942",
     address: {
       "@type": "PostalAddress",

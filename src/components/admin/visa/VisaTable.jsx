@@ -49,7 +49,7 @@ export default function VisaTable({ visas }) {
 
                 <td className="p-3">{visa.validity}</td>
 
-                <td className="p-3 font-medium">₹{visa.price}</td>
+                <td className="p-3 font-medium">AED {visa.price?.toLocaleString()}</td>
 
                 <td className="p-3">
                   <div className="flex justify-center gap-2">

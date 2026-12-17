@@ -53,7 +53,7 @@ export async function GET(req) {
 
             gl: "in",
             hl: "en",
-            currency: "INR",
+            currency: "AED",
         }
 
         // ✅ return_date sirf round trip me hi bhejo

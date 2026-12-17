@@ -79,16 +79,16 @@ function Nav() {
         <div className='relative z-50'>
             <div className={`${opicity ? "fixed top-0 left-0 right-0 z-50" : "sticky top-0 left-0  right-0 z-50"}`} >
                 <div className={`${scroll ? " bg-white/30 backdrop-blur-md shadow-white shadow" : "bg-white/30 backdrop-blur-md"} z-50 transition-all duration-300 p-3`}>
-                    <div className='flex items-center justify-between '>
+                    <div className='flex w-full items-center justify-between '>
                         <div className='flex items-center justify-center gap-3'>
                             <div onClick={() => setismobile(!ismobile)} className='md:hidden'>
                                 <Menu />
                             </div>
                             <Link href={"/"} className='flex items-center justify-center gap-4'>
                             <div className='flex justify-center items-center'>
-                                <Image src={'/NylaTravels.svg'} alt='Nyla Travels' width={60} height={60} loading='eager' />
+                                <Image src={'/goldcoast.png'} alt='GoldCoast Tourism' width={40} height={40} loading='eager' />
                                 <h2 className='text-xl'>
-                                    <span className='text-primary'>Nyla </span><span className='text-secondary'>Travels</span>
+                                    <span className='text-primary'>GoldCoast </span><span className='text-secondary'>Tourism</span>
                                 </h2>
                             </div>
                             </Link>

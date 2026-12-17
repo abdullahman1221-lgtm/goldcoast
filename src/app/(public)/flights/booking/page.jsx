@@ -344,7 +344,7 @@ export default function BookingPage() {
           <div>
             <p className="text-xs text-gray-500">Total for {totalTravellers} traveller{totalTravellers > 1 ? 's' : ''} (incl. taxes)</p>
             <p className="text-2xl font-bold" style={{ color: '#0d7fd6' }}>
-              ₹{totalPrice.toLocaleString('en-IN')}
+              AED {totalPrice.toLocaleString('en-IN')}
             </p>
           </div>
           <Button

@@ -24,9 +24,9 @@ export default function Footer() {
           {/* About */}
           <div>
             <div className='flex  justify-start items-center'>
-              <Image src={'/NylaTravels.svg'} alt='Nyla Travels' width={60} height={60} loading='eager' />
+              <Image src={'/goldcoast.png'} alt='GoldCoast Tourism' width={60} height={60} loading='eager' />
               <h2 className='text-xl'>
-                <span className='text-primary'>Nyla</span><span className='text-secondary'>Travels</span>
+                <span className='text-primary'>GoldCost</span><span className='text-secondary'>Trousim</span>
               </h2>
             </div>
 
@@ -101,7 +101,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-12 border-t pt-6 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Nyla Travels. All rights reserved.
+          © {new Date().getFullYear()} GoldCoast Tourism. All rights reserved.
         </div>
       </div>
     </footer>

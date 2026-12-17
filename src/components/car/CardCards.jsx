@@ -15,10 +15,10 @@ const handleWhatssapp = (itm) => {
 ⛽ Fuel: ${itm.FuelType}
 🚪 Doors: ${itm.Doors}
 
-💰 Per Day: ₹${itm?.Rentday?.price} (${itm?.Rentday?.Km} Km)
-💰 Per Week: ₹${itm?.Rentweek?.price} (${itm?.Rentweek?.Km} Km)
+💰 Per Day: AED ${itm?.Rentday?.price} (${itm?.Rentday?.Km} Km)
+💰 Per Week: AED ${itm?.Rentweek?.price} (${itm?.Rentweek?.Km} Km)
 
-💵 Deposit: ₹${itm.Deposit}
+💵 Deposit: AED ${itm.Deposit}
 
 Please let me know about the availability and booking process.`;
 
@@ -95,7 +95,7 @@ Please let me know about the availability and booking process.`;
                     Per Day
                   </p>
                   <p className="text-lg font-bold text-primary leading-tight">
-                    ₹{itm?.rentDay?.price}
+                    AED {itm?.rentDay?.price}
                   </p>
                   <p className="text-[11px] text-muted-foreground">
                     {itm?.rentDay?.km} Km
@@ -106,7 +106,7 @@ Please let me know about the availability and booking process.`;
                     Per Week
                   </p>
                   <p className="text-lg font-bold text-primary leading-tight">
-                    ₹{itm?.rentWeek?.price}
+                    AED {itm?.rentWeek?.price}
                   </p>
                   <p className="text-[11px] text-muted-foreground">
                     {itm?.rentWeek?.km} Km
@@ -121,7 +121,7 @@ Please let me know about the availability and booking process.`;
                 </span>
                 <span className="flex items-center gap-1">
                   <ShieldCheck className="w-3.5 h-3.5 text-secondary" />
-                  Deposit ₹{itm.deposit}
+                  Deposit AED {itm.deposit}
                 </span>
                 <span className="flex items-center gap-1">
                   <Truck className="w-3.5 h-3.5 text-secondary" />

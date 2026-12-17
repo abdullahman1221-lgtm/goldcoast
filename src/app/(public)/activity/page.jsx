@@ -10,7 +10,7 @@ export const metadata = {
   title: "Travel Activities & Tours",
 
   description:
-    "Discover exciting travel activities, sightseeing tours, adventure experiences, attraction tickets, and family-friendly experiences with Nyla Travels.",
+    "Discover exciting travel activities, sightseeing tours, adventure experiences, attraction tickets, and family-friendly experiences with Goldcoast Tourism L.L.C.",
 
   keywords: [
     "Travel Activities",
@@ -22,7 +22,7 @@ export const metadata = {
     "Dubai Activities",
     "City Tours",
     "Family Activities",
-    "Nyla Travels",
+    "Goldcoast Tourism L.L.C",
   ],
 
   alternates: {
@@ -30,11 +30,11 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Travel Activities & Tours | Nyla Travels",
+    title: "Travel Activities & Tours | Goldcoast Tourism L.L.C",
     description:
-      "Book sightseeing tours, adventure activities, attraction tickets, and unforgettable travel experiences with Nyla Travels.",
-    url: "https://nylatravels.com/activity",
-    siteName: "Nyla Travels",
+      "Book sightseeing tours, adventure activities, attraction tickets, and unforgettable travel experiences with Goldcoast Tourism L.L.C.",
+    url: "https://goldcoasttourisms.com/activity",
+    siteName: "Goldcoast Tourism L.L.C",
     type: "website",
     images: [
       {
@@ -48,9 +48,9 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Travel Activities & Tours | Nyla Travels",
+    title: "Travel Activities & Tours | Goldcoast Tourism L.L.C",
     description:
-      "Explore and book the best travel activities and tours with Nyla Travels.",
+      "Explore and book the best travel activities and tours with Goldcoast Tourism L.L.C.",
     images: ["/og-activities.png"],
   },
 
@@ -71,24 +71,24 @@ export default async function ActivitiesPage({searchParams}) {
   name: "Travel Activities",
 
   description:
-    "Explore and book exciting travel activities, sightseeing tours, desert safaris, attraction tickets, and unforgettable experiences with Nyla Travels.",
+    "Explore and book exciting travel activities, sightseeing tours, desert safaris, attraction tickets, and unforgettable experiences with Goldcoast Tourism L.L.C.",
 
-  url: "https://nylatravels.com/activities",
+  url: "https://goldcoasttourisms.com/activities",
 
-  image: "https://nylatravels.com/og-activities.png",
+  image: "https://goldcoasttourisms.com/og-activities.png",
 
   isPartOf: {
     "@type": "WebSite",
-    name: "Nyla Travels",
-    url: "https://nylatravels.com",
+    name: "Goldcoast Tourism L.L.C",
+    url: "https://goldcoasttourisms.com",
   },
 
   publisher: {
     "@type": "TravelAgency",
-    name: "Nyla Travels",
+    name: "Goldcoast Tourism L.L.C",
     logo: {
       "@type": "ImageObject",
-      url: "https://nylatravels.com/NylaTravels.png",
+      url: "https://goldcoasttourisms.com/goldcoast.png",
     },
   },
 };

@@ -125,7 +125,7 @@ export default function FlightCard({ flight,onSelect }) {
         {/* Price + CTA — mobile pe apni alag row, top border se separate */}
         <div className="flex items-center justify-between pt-2 border-t sm:border-t-0 sm:pt-0 sm:justify-end sm:gap-3 sm:w-1/5">
             <p className="text-lg font-bold" style={{ color: '#0d7fd6' }}>
-                ₹{getFlightSellingPrice(flight.price).sellingPrice?.toLocaleString('en-IN')}
+                AED {getFlightSellingPrice(flight.price).sellingPrice?.toLocaleString('en-IN')}
             </p>
             <button
                 onClick={(e) => {

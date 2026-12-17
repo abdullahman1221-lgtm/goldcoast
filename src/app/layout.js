@@ -21,18 +21,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://nylatravels.com"),
+  metadataBase: new URL("https://goldcoasttourisms.com"),
 
   title: {
-    default: "Nyla Travels | Flights, Hotels, Visa & Holiday Packages",
-    template: "%s | Nyla Travels",
+    default: "Goldcoast Tourism L.L.C | Flights, Hotels, Visa & Holiday Packages",
+    template: "%s | Goldcoast Tourism L.L.C",
   },
 
   description:
-    "Book flights, hotels, visa services, airport transfers, and holiday packages with Nyla Travels at affordable prices.",
+    "Book flights, hotels, visa services, airport transfers, and holiday packages with Goldcoast Tourism L.L.C at affordable prices.",
 
   keywords: [
-    "Nyla Travels",
+    "Goldcoast Tourism L.L.C",
     "Flights",
     "Dubai Visa",
     "Holiday Packages",
@@ -46,15 +46,15 @@ export const metadata = {
 
   authors: [
     {
-      name: "Nyla Travels",
+      name: "Goldcoast Tourism L.L.C",
     },
   ],
 
-  creator: "Nyla Travels",
+  creator: "Goldcoast Tourism L.L.C",
 
-  publisher: "Nyla Travels",
+  publisher: "Goldcoast Tourism L.L.C",
 
-  applicationName: "Nyla Travels",
+  applicationName: "Goldcoast Tourism L.L.C",
 
   robots: {
     index: true,
@@ -66,11 +66,11 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Nyla Travels",
+    title: "Goldcoast Tourism L.L.C",
     description:
-      "Book flights, hotels, visas and holiday packages with Nyla Travels.",
-    url: "https://nylatravels.com",
-    siteName: "Nyla Travels",
+      "Book flights, hotels, visas and holiday packages with Goldcoast Tourism L.L.C.",
+    url: "https://goldcoasttourisms.com",
+    siteName: "Goldcoast Tourism L.L.C",
     locale: "en_US",
     type: "website",
     images: [
@@ -78,14 +78,14 @@ export const metadata = {
         url: "/og-home.jpg",
         width: 1200,
         height: 630,
-        alt: "Nyla Travels",
+        alt: "Goldcoast Tourism L.L.C",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Nyla Travels",
+    title: "Goldcoast Tourism L.L.C",
     description:
       "Flights, Hotels, Visa Services & Holiday Packages",
     images: ["/og-home.jpg"],

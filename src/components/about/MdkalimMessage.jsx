@@ -14,15 +14,15 @@ function MdkalimMessage() {
                           <h2 className='text-3xl  lg:text-5xl text-primary font-cinzel tracking-wider  font-bold mb-8'>Message from MD Kalim</h2>
                     </HeadingMotion>
                        <HeadingMotion>
-                           <h3 className='text-sm sm:text-xl md:text-2xl font-bold p-0'>Welcome to Nyla Travels.</h3>
+                           <h3 className='text-sm sm:text-xl md:text-2xl font-bold p-0'>Welcome to GoldCoast Tourism.</h3>
                        </HeadingMotion>
                        <HeadingMotion>  <p className='text-base text-left sm:text-left  md:text-lg'>
-                            At Nyla Travels, our mission is to create a trusted connection between India and Dubai by providing reliable travel and business support. Along with holiday packages, visa services, flights, and hotel bookings, we also assist clients with document services, real estate guidance, and business support in Dubai. Our goal is to make every journey simple, secure, and full of new opportunities. Through honesty, dedication, and personalized service, we are committed to helping our clients travel, grow, and achieve their dreams with confidence.
+                            At GoldCoast Tourism, our mission is to create a trusted connection between India and Dubai by providing reliable travel and business support. Along with holiday packages, visa services, flights, and hotel bookings, we also assist clients with document services, real estate guidance, and business support in Dubai. Our goal is to make every journey simple, secure, and full of new opportunities. Through honesty, dedication, and personalized service, we are committed to helping our clients travel, grow, and achieve their dreams with confidence.
                         </p></HeadingMotion>
                         <HeadingMotion>
                                 <div className='flex flex-col gap-2 text-right'>
                             <h3 className='font-semibold'>— MD Kalim</h3>
-                            <p className='text-[10px]'>Founder & Managing Director, Nyla Travels</p>
+                            <p className='text-[10px]'>Managing Director, GoldCoast Tourism</p>
                         </div>
                         </HeadingMotion>
                        

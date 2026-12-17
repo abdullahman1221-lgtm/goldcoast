@@ -26,7 +26,7 @@ export default function Testimonials() {
           </h2>
 
           <p className="mt-4 text-muted-foreground">
-            Hear from travelers who trusted Nyla Travels.
+            Hear from travelers who trusted GoldCoast Tourism.
           </p>
         </motion.div>
 

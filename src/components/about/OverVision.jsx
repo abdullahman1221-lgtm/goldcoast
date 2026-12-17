@@ -14,7 +14,7 @@ function OverVision() {
                    <h2 className='text-3xl  lg:text-5xl text-primary font-cinzel tracking-wider text-center md:text-left  font-bold mb-8'>Our Vision</h2>
                 </HeadingMotion>
                 <HeadingMotion>
-                     <p className='text-lg md:text-xl text-gray-700 mt-4 text-center md:text-left'>At Nyla Travels,  Our vision is to become one of the most trusted and respected travel companies by inspiring people to discover the beauty of the world. We aim to build lasting relationships with our clients through honesty, innovation, and a commitment to excellence, making Nyla Travels the first choice for every journey.</p>
+                     <p className='text-lg md:text-xl text-gray-700 mt-4 text-center md:text-left'>At GoldCoast Tourism,  Our vision is to become one of the most trusted and respected travel companies by inspiring people to discover the beauty of the world. We aim to build lasting relationships with our clients through honesty, innovation, and a commitment to excellence, making GoldCoast Tourism the first choice for every journey.</p>
                 </HeadingMotion>
                   
                 

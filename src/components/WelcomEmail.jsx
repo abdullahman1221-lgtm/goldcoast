@@ -21,7 +21,7 @@ export default function WelcomeEmail({
   return (
     <Html>
       <Head />
-      <Preview>Welcome to Nyla Travels — let&apos;s plan your next trip</Preview>
+      <Preview>Welcome to GoldCoast Tourism — let&apos;s plan your next trip</Preview>
       <Tailwind
         config={{
           theme: {
@@ -36,7 +36,7 @@ export default function WelcomeEmail({
         <Body className="bg-gray-100 font-sans">
           <Container className="mx-auto my-0 max-w-[560px] rounded-lg bg-white px-6 py-8">
             <Heading className="mb-6 text-center text-2xl font-bold text-brand">
-              Nyla Travels
+              GoldCoast Tourism
             </Heading>
 
             <Section className="px-2">
@@ -45,7 +45,7 @@ export default function WelcomeEmail({
               </Text>
 
               <Text className="text-[15px] leading-6 text-gray-600">
-                Welcome to the Nyla Travels family! Thanks for choosing us as
+                Welcome to the GoldCoast Tourism family! Thanks for choosing us as
                 your travel partner. You now have access to exclusive deals,
                 curated packages, and personalized trip planning.
               </Text>
@@ -71,7 +71,7 @@ export default function WelcomeEmail({
             <Hr className="my-6 border-gray-200" />
 
             <Text className="text-center text-xs text-gray-400">
-              Nyla Travels &middot;{" "}
+              GoldCoast Tourism &middot;{" "}
               <Link href={loginUrl} className="text-brand underline">
                 nylatravels.com
               </Link>

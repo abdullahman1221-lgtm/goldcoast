@@ -34,7 +34,7 @@ function Hero() {
                                     </h1>
                                     <div className='w-full lg:text-right'>
                                         <p className="mb-8  lg:mr-auto text-center lg:text-left text- max-w-lg leading-8 text-lg lg:text-2xl text-white/90">
-                                            Nyla Travel helps travelers with Dubai visas, holiday packages,
+                                            GoldCoast Tourism  helps travelers with Dubai visas, holiday packages,
                                             airport assistance, hotel bookings, and personalized travel support.
                                         </p>
                                     </div>

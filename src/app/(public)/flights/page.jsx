@@ -1,9 +1,9 @@
 import FlightSearchForm from "@/components/form/FlightSearchForm";
 export const metadata = {
-  title: "Flight Booking | Nyla Travels",
+  title: "Flight Booking | Goldcoast Tourism L.L.C",
 
   description:
-    "Search and book domestic and international flights with Nyla Travels. Compare airfares, find the best flight deals, and book your journey online with ease.",
+    "Search and book domestic and international flights with Goldcoast Tourism L.L.C. Compare airfares, find the best flight deals, and book your journey online with ease.",
 
   keywords: [
     "Flight Booking",
@@ -15,7 +15,7 @@ export const metadata = {
     "Flight Deals",
     "Airfare",
     "Airline Tickets",
-    "Nyla Travels",
+    "Goldcoast Tourism L.L.C",
   ],
 
   alternates: {
@@ -23,27 +23,27 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Flight Booking | Nyla Travels",
+    title: "Flight Booking | Goldcoast Tourism L.L.C",
     description:
-      "Compare and book flights at the best prices with Nyla Travels. Domestic and international flight booking made easy.",
-    url: "https://nylatravels.com/flights",
-    siteName: "Nyla Travels",
+      "Compare and book flights at the best prices with Goldcoast Tourism L.L.C. Domestic and international flight booking made easy.",
+    url: "https://goldcoasttourisms.com/flights",
+    siteName: "Goldcoast Tourism L.L.C",
     type: "website",
     images: [
       {
         url: "/og-flights.png",
         width: 1200,
         height: 630,
-        alt: "Flight Booking - Nyla Travels",
+        alt: "Flight Booking - Goldcoast Tourism L.L.C",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Flight Booking | Nyla Travels",
+    title: "Flight Booking | Goldcoast Tourism L.L.C",
     description:
-      "Book domestic and international flights with Nyla Travels.",
+      "Book domestic and international flights with Goldcoast Tourism L.L.C.",
     images: ["/og-flights.png"],
   },
 
@@ -63,17 +63,17 @@ export default function page(){
   serviceType: "Flight Booking",
 
   description:
-    "Search and book domestic and international flights with Nyla Travels. Compare airfares and book airline tickets at the best prices.",
+    "Search and book domestic and international flights with Goldcoast Tourism L.L.C. Compare airfares and book airline tickets at the best prices.",
 
-  url: "https://nylatravels.com/flights",
+  url: "https://goldcoasttourisms.com/flights",
 
-  image: "https://nylatravels.com/og-flights.png",
+  image: "https://goldcoasttourisms.com/og-flights.png",
 
   provider: {
     "@type": "TravelAgency",
-    name: "Nyla Travels",
-    url: "https://nylatravels.com",
-    logo: "https://nylatravels.com/NylaTravels.png",
+    name: "Goldcoast Tourism L.L.C",
+    url: "https://goldcoasttourisms.com",
+    logo: "https://goldcoasttourisms.com/goldcoast.png",
     telephone: "+919213909942",
   },
 

@@ -413,7 +413,7 @@ export default function FlightSearchForm({ defaultValues, compact = false }) {
       {/* Search button */}
       <Button
         onClick={handleSearch}
-        className="w-full mt-4 h-12 rounded-xl bg-[#003069] hover:bg-[#0d7fd6] text-white font-medium"
+        className="w-full mt-4 h-12 rounded-xl bg-primary hover:bg-muted-foreground text-white font-medium"
       >
         <Search className="mr-2 h-4 w-4" />
         Search flights

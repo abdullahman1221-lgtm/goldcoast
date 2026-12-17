@@ -95,7 +95,7 @@ export default function FlightFilters({ filters, setFilters, airlines, maxPrice 
       {/* Price range */}
       <div>
         <p className="text-sm font-medium mb-2">
-          Max Price: ₹{filters.maxPrice?.toLocaleString('en-IN')}
+          Max Price: AED {filters.maxPrice?.toLocaleString('en-IN')}
         </p>
         <input
           type="range"

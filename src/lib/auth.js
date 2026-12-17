@@ -11,7 +11,7 @@ await connectDB()
 const client = mongoose.connection.getClient()
 // console.log(client.db("NylaTravels").databaseName);
 export const auth = betterAuth({
-    database: mongodbAdapter(client.db("NylaTravels")),
+    database: mongodbAdapter(client.db("goldcoast")),
     baseURL: process.env.BETTER_AUTH_URL,
     secret: process.env.BETTER_AUTH_SECRET,
     trustedOrigins: [
@@ -45,12 +45,12 @@ export const auth = betterAuth({
                         try {
                             console.log('sending welcome email to', user.email);
                             const { data ,error } = await resend.emails.send({
-                                from: "Nyla Travels <support@nylatravels.com>",
+                                from: "Goldcoast Tourism L.L.C <support@goldcoasttourisms.com>",
                                 to: user.email,
-                                subject: "Welcome to Nyla Travels!",
+                                subject: "Welcome to Goldcoast Tourism L.L.C!",
                                 react: WelcomeEmail({
                                     userFirstname: user.name ?? "Traveler",
-                                    loginUrl: "https://nylatravels.com",
+                                    loginUrl: "https://goldcoasttourisms.com",
                                 }),
                             });
                             console.log("Welcome email sent:", data);

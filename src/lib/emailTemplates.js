@@ -29,7 +29,7 @@ export function customerConfirmationTemplate(booking) {
 
             <tr>
               <td style="background: linear-gradient(135deg, #0f766e 0%, #0891b2 100%); padding: 36px 32px; text-align:center;">
-                <div style="font-size:22px; font-weight:800; color:#ffffff; letter-spacing:0.5px;">✈️ NYLA TRAVELS</div>
+                <div style="font-size:22px; font-weight:800; color:#ffffff; letter-spacing:0.5px;">✈️ Goldcoast Tourism L.L.C</div>
                 <div style="font-size:13px; color:#ccfbf1; margin-top:6px; letter-spacing:1px; text-transform:uppercase;">Airport Assistance Confirmed</div>
               </td>
             </tr>
@@ -131,7 +131,7 @@ export function customerConfirmationTemplate(booking) {
 
             <tr>
               <td style="background-color:#0f172a; padding: 24px 32px; text-align:center;">
-                <div style="font-size:13px; color:#94a3b8; margin-bottom:4px;">Nyla Travels — Making journeys effortless</div>
+                <div style="font-size:13px; color:#94a3b8; margin-bottom:4px;">Goldcoast Tourism L.L.C — Making journeys effortless</div>
                 <div style="font-size:12px; color:#64748b;">support@nylatravels.com</div>
               </td>
             </tr>

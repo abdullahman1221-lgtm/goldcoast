@@ -41,7 +41,7 @@ function VisaCard({visaDatas}) {
              <div className='flex justify-between items-center text-gray-300 gap-3'>
                 <p className='flex flex-col justify-center font-bold items-center text-[14px] lg:text-[18px]'>Stay <span className='text-[10px] lg:text-[15px] text-semibold'>{visa.lengthOfStay}</span></p>
                 <p className='flex flex-col justify-center font-bold items-center text-[14px] lg:text-[18px]'>Validity <span className='text-[10px] lg:text-[15px] text-semibold' >{visa.validity}</span></p>
-                <p className='flex flex-col justify-center font-bold items-center   text-[14px] lg:text-[18px]'>Fees <span className='text-[10px] lg:text-[15px] text-semibold'>₹{visa.price}</span></p>
+                <p className='flex flex-col justify-center font-bold items-center   text-[14px] lg:text-[18px]'>Fees <span className='text-[10px] lg:text-[15px] text-semibold'>AED {visa.price}</span></p>
 
               </div> 
              <div className="h-[0.5px]  bg-gray-300 my-3 w-[90%] "></div>

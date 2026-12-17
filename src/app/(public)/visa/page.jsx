@@ -5,10 +5,10 @@ import {Suspense} from 'react'
 
 
 export const metadata = {
-  title: "Visa Services | Nyla Travels",
+  title: "Visa Services | Goldcoast Tourism L.L.C",
 
   description:
-    "Apply for tourist, business, and visit visas with Nyla Travels. Fast visa processing, expert assistance, and competitive prices for UAE and international destinations.",
+    "Apply for tourist, business, and visit visas with Goldcoast Tourism L.L.C. Fast visa processing, expert assistance, and competitive prices for UAE and international destinations.",
 
   keywords: [
     "Visa Services",
@@ -20,7 +20,7 @@ export const metadata = {
     "Travel Visa",
     "Visa Assistance",
     "Visa Application",
-    "Nyla Travels",
+    "Goldcoast Tourism L.L.C",
   ],
 
   alternates: {
@@ -28,27 +28,27 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Visa Services | Nyla Travels",
+    title: "Visa Services | Goldcoast Tourism L.L.C",
     description:
-      "Get fast and reliable visa services with Nyla Travels. Apply for tourist, business, and visit visas online.",
-    url: "https://nylatravels.com/visa",
-    siteName: "Nyla Travels",
+      "Get fast and reliable visa services with Goldcoast Tourism L.L.C. Apply for tourist, business, and visit visas online.",
+    url: "https://goldcoasttourisms.com/visa",
+    siteName: "Goldcoast Tourism L.L.C",
     type: "website",
     images: [
       {
         url: "/og-visa.png",
         width: 1200,
         height: 630,
-        alt: "Visa Services - Nyla Travels",
+        alt: "Visa Services - Goldcoast Tourism L.L.C",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Visa Services | Nyla Travels",
+    title: "Visa Services | Goldcoast Tourism L.L.C",
     description:
-      "Apply for UAE and international visas with Nyla Travels.",
+      "Apply for UAE and international visas with Goldcoast Tourism L.L.C.",
     images: ["/og-visa.png"],
   },
 
@@ -71,17 +71,17 @@ export default async function page({searchParams}) {
   serviceType: "Visa Services",
 
   description:
-    "Apply for tourist, business, and visit visas with Nyla Travels. Fast visa processing and expert visa assistance.",
+    "Apply for tourist, business, and visit visas with Goldcoast Tourism L.L.C. Fast visa processing and expert visa assistance.",
 
-  url: "https://nylatravels.com/visa",
+  url: "https://goldcoasttourisms.com/visa",
 
-  image: "https://nylatravels.com/og-visa.png",
+  image: "https://goldcoasttourisms.com/og-visa.png",
 
   provider: {
     "@type": "TravelAgency",
-    name: "Nyla Travels",
-    url: "https://nylatravels.com",
-    logo: "https://nylatravels.com/NylaTravels.png",
+    name: "Goldcoast Tourism L.L.C",
+    url: "https://goldcoasttourisms.com",
+    logo: "https://goldcoasttourisms.com/goldcoast.png",
     telephone: "+919213909942",
   },
 

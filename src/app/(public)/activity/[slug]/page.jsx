@@ -16,16 +16,16 @@ export async function generateMetadata({ params }) {
 
     if (!activity) {
         return {
-            title: "Activity Not Found | Nyla Travels",
+            title: "Activity Not Found | Goldcoast Tourism L.L.C",
         };
     }
 
     return {
-        title: `${activity.title} | Nyla Travels`,
+        title: `${activity.title} | Goldcoast Tourism L.L.C`,
 
         description:
             activity.description?.slice(0, 160) ||
-            `Book ${activity.title} with Nyla Travels.`,
+            `Book ${activity.title} with Goldcoast Tourism L.L.C.`,
 
         keywords: [
             activity.title,
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }) {
             activity.category,
             "Travel Activities",
             "Tours",
-            "Nyla Travels",
+            "Goldcoast Tourism L.L.C",
         ].filter(Boolean),
 
         alternates: {
@@ -41,12 +41,12 @@ export async function generateMetadata({ params }) {
         },
 
         openGraph: {
-            title: `${activity.title} | Nyla Travels`,
+            title: `${activity.title} | Goldcoast Tourism L.L.C`,
             description:
                 activity.description?.slice(0, 160) ||
-                `Book ${activity.title} online with Nyla Travels.`,
-            url: `https://nylatravels.com/activities/${activity.slug}`,
-            siteName: "Nyla Travels",
+                `Book ${activity.title} online with Goldcoast Tourism L.L.C.`,
+            url: `https://goldcoasttourisms.com/activities/${activity.slug}`,
+            siteName: "Goldcoast Tourism L.L.C",
             type: "website",
             images: [
                 {
@@ -60,7 +60,7 @@ export async function generateMetadata({ params }) {
 
         twitter: {
             card: "summary_large_image",
-            title: `${activity.title} | Nyla Travels`,
+            title: `${activity.title} | Goldcoast Tourism L.L.C`,
             description:
                 activity.description?.slice(0, 160) ||
                 `Book ${activity.title} online.`,
@@ -97,7 +97,7 @@ export default async function ActivityDetailPage({ params }) {
 
         description: activity.description,
 
-        url: `https://nylatravels.com/activities/${activity.slug}`,
+        url: `https://goldcoasttourisms.com/activities/${activity.slug}`,
 
         image: activity.images.map((img) => img.url),
 
@@ -110,9 +110,9 @@ export default async function ActivityDetailPage({ params }) {
 
         provider: {
             "@type": "TravelAgency",
-            name: "Nyla Travels",
-            url: "https://nylatravels.com",
-            logo: "https://nylatravels.com/NylaTravels.png",
+            name: "Goldcoast Tourism L.L.C",
+            url: "https://goldcoasttourisms.com",
+            logo: "https://goldcoasttourisms.com/goldcoast.png",
         },
 
         additionalProperty: [
@@ -133,7 +133,7 @@ export default async function ActivityDetailPage({ params }) {
             price: activity.price,
             priceCurrency: activity.currency,
             availability: "https://schema.org/InStock",
-            url: `https://nylatravels.com/activities/${activity.slug}`,
+            url: `https://goldcoasttourisms.com/activities/${activity.slug}`,
         },
     };
 
@@ -283,7 +283,7 @@ export default async function ActivityDetailPage({ params }) {
                         <div className="sticky top-25 bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
                             <p className="text-xs text-gray-400">Starting From</p>
                             <p className="text-3xl font-bold text-gray-900 mb-5">
-                                INR {price?.toLocaleString()}
+                                AED  {price?.toLocaleString()}
                             </p>
 
                             <button className="w-full py-3 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition">

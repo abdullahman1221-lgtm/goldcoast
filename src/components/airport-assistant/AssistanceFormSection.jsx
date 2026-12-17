@@ -13,7 +13,7 @@ function AssistanceFormSection() {
     return (
         <>
             <section>
-                <div className=' bg-linear-to-br from-[#003069] to-[#0d7fd6]'>
+                <div className=' bg-linear-to-br from-yellow-400 to-[#0d7fd6]'>
                     {/* <Image
                src="/airport-assistant-form.webp"
                alt="Airport Assistance Form"
