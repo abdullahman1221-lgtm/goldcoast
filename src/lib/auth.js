@@ -15,8 +15,8 @@ export const auth = betterAuth({
     baseURL: process.env.BETTER_AUTH_URL,
     secret: process.env.BETTER_AUTH_SECRET,
     trustedOrigins: [
-        "https://nylatravels.com",
-        "https://www.nylatravels.com"
+        "https://goldcoasttourisms.com",
+        "https://www.goldcoasttourisms.com"
     ],
     user: {
         additionalFields: {
