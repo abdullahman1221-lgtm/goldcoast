@@ -22,7 +22,7 @@ export default function GlobalError({ error, reset }) {
         <div style={styles.dots} aria-hidden="true" />
 
         <main style={styles.main}>
-          <p style={styles.eyebrow}>Nyla Travels &middot; Systems Status</p>
+          <p style={styles.eyebrow}>GOLDCOAST TOURISM L.L.C &middot; Systems Status</p>
 
           <div style={styles.badgeWrap}>
             <span style={styles.badge}>GROUNDED</span>

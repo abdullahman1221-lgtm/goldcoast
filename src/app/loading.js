@@ -28,7 +28,7 @@ export default function Loading() {
 
       <div className="relative z-10 flex w-full max-w-sm flex-col items-center">
         <p className="mb-8 text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-400">
-          Nyla Travels
+          GOLDCOAST TOURISM L.L.C &middot; Arrivals / Departures
         </p>
 
         {/* flight path */}

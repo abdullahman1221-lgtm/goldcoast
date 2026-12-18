@@ -38,7 +38,7 @@ export default function Error({ error, reset }) {
 
       <main className="relative z-10 w-full max-w-md text-center">
         <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-400">
-          Nyla Travels &middot; Systems Status
+          GOLDCOAST TOURISM L.L.C &middot; Systems Status
         </p>
 
         {/* status board */}
@@ -63,7 +63,7 @@ export default function Error({ error, reset }) {
             <span className="uppercase tracking-wide text-[#f2ecdd]/50">
               Flight
             </span>
-            <span className="font-mono font-semibold">NYLA-500</span>
+            <span className="font-mono font-semibold">GOLDCOAST-500</span>
           </div>
           <div className="flex justify-between py-2 text-[13px]">
             <span className="uppercase tracking-wide text-[#f2ecdd]/50">

@@ -85,7 +85,7 @@ export default function NotFound() {
 
       <main className="relative z-10 w-full max-w-md text-center">
         <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-400">
-          Nyla Travels &middot; Arrivals / Departures
+          GOLDCOAST TOURISM L.L.C &middot; Arrivals / Departures
         </p>
 
         <div className="mb-7 flex justify-center gap-2.5">
@@ -137,7 +137,7 @@ export default function NotFound() {
             asChild
             className="w-full bg-amber-400 font-bold text-[#0b2027] hover:bg-amber-300"
           >
-            <Link href="/">Return to Nyla Travels →</Link>
+            <Link href="/">Return to GoldCoast Tourism →</Link>
           </Button>
         </div>
       </main>
