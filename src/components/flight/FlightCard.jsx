@@ -30,9 +30,9 @@ export default function FlightCard({ flight,onSelect }) {
     function getFlightSellingPrice(cost) {
   let margin = 0;
 
-  if (cost <= 20000) {
+  if (cost <= 2000) {
     margin = 10;
-  } else if (cost <= 50000) {
+  } else if (cost <= 5000) {
     margin = 7;
   } else {
     margin = 5;
