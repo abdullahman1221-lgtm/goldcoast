@@ -4,7 +4,7 @@
 export function Whatsapp() {
       
          const wamsg = "Hello! I'm interested in learning more about your travel services. Could you please provide me with more information?"
-        window.open(`https://wa.me/9213909942?text=${encodeURIComponent(wamsg)}`,'_blank')
+        window.open(`https://wa.me/+971562244842?text=${encodeURIComponent(wamsg)}`,'_blank')
      
 }
 
