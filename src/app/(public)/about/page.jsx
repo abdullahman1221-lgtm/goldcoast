@@ -77,7 +77,7 @@ function page() {
     description:
       "Goldcoast Tourism L.L.C is a trusted travel agency offering flight booking, visa services, holiday packages, airport assistance, travel activities, and car rental services.",
     email: "info@goldcoasttourisms.com",
-    telephone: "+97 ",
+    telephone: "+971 56 224 4842 ",
     address: {
       "@type": "PostalAddress",
       addressLocality: " Residence 1072, Al Muteena (Deira, Dubai) — Office 2A-09",

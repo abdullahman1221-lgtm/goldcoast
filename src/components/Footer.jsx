@@ -74,7 +74,7 @@ export default function Footer() {
             <div className="space-y-4 text-muted-foreground">
               <div className="flex items-center gap-3">
                 <Phone className="size-4" />
-                <span>+971 56833 8318</span>
+                <span>+971 56 224 4842</span>
               </div>
 
               <div className="flex items-center gap-3">

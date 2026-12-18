@@ -74,7 +74,7 @@ export default function page(){
     name: "Goldcoast Tourism L.L.C",
     url: "https://goldcoasttourisms.com",
     logo: "https://goldcoasttourisms.com/goldcoast.png",
-    telephone: "+919213909942",
+    telephone: "+971 56 224 4842",
   },
 
   areaServed: {
