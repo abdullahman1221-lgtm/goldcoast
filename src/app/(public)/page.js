@@ -76,10 +76,9 @@ export default function Home() {
     telephone: "+91 9213909942",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Laxmi Nagar",
-      addressRegion: "Delhi",
-      postalCode: "110092",
-      addressCountry: "IN",
+      addressLocality: " Residence 1072, Al Muteena (Deira, Dubai) — Office 2A-09",
+      addressRegion: "Dubai",
+      addressCountry: "AE",
     },
   };
 

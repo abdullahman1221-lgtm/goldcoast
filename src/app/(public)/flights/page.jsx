@@ -79,7 +79,7 @@ export default function page(){
 
   areaServed: {
     "@type": "Country",
-    name: "India",
+    name: "UAE",
   },
 
   availableLanguage: [

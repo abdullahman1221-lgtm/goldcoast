@@ -77,12 +77,12 @@ function page() {
     description:
       "Goldcoast Tourism L.L.C is a trusted travel agency offering flight booking, visa services, holiday packages, airport assistance, travel activities, and car rental services.",
     email: "info@goldcoasttourisms.com",
-    telephone: "+91 9213909942",
+    telephone: "+97 ",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Laxmi Nagar",
-      addressRegion: "Delhi",
-      addressCountry: "IN",
+      addressLocality: " Residence 1072, Al Muteena (Deira, Dubai) — Office 2A-09",
+      addressRegion: "Dubai",
+      addressCountry: "AE",
     },
     sameAs: [
       "https://www.facebook.com/nyla.travels",

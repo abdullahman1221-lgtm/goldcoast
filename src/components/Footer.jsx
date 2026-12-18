@@ -74,18 +74,18 @@ export default function Footer() {
             <div className="space-y-4 text-muted-foreground">
               <div className="flex items-center gap-3">
                 <Phone className="size-4" />
-                <span>+91 9213909942</span>
+                <span>+971 56833 8318</span>
               </div>
 
               <div className="flex items-center gap-3">
                 <Mail className="size-4" />
-                <span>info@nylatravels.com</span>
+                <span>info@goldcoasttourisms.com</span>
               </div>
 
               <div className="flex items-start gap-3">
                 <MapPin className="mt-1 size-4" />
                 <span>
-                 Laxmi Nagar, New Delhi, India
+                  Residence 1072, Al Muteena (Deira, Dubai) — Office 2A-09
                 </span>
               </div>
             </div>

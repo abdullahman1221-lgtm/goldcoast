@@ -40,7 +40,7 @@ function SideMenu({ ismobile, setismobile, link }) {
                                ${ismobile ? "translate-x-0" : "-translate-x-full"}`}>
                     <div  className='flex items-center justify-between p-2'>
                         <div>
-                            <Image src={'/NylaTravels.svg'} alt='GoldCoast Tourism' width={60} height={60} loading='eager' />
+                            <Image src={'/goldcoast.svg'} alt='GoldCoast Tourism' width={60} height={60} loading='eager' />
                         </div>
                         <button type='button' onClick={() => setismobile(false)} className='flex h-10 w-10 items-center justify-center rounded-full'>
                             <X />

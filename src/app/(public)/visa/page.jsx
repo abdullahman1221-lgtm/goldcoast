@@ -82,12 +82,12 @@ export default async function page({searchParams}) {
     name: "Goldcoast Tourism L.L.C",
     url: "https://goldcoasttourisms.com",
     logo: "https://goldcoasttourisms.com/goldcoast.png",
-    telephone: "+919213909942",
+    telephone: "+971 568338318",
   },
 
   areaServed: {
     "@type": "Country",
-    name: "India",
+    name: "UAE",
   },
 
   availableLanguage: [
