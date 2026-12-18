@@ -73,7 +73,7 @@ export default function Home() {
     image: "https://goldcoasttourisms.com/og-home.png",
     description:
       "Book flights, visa services, car rentals, activities and airport assistance with Goldcoast Tourism L.L.C.",
-    telephone: "+91 9213909942",
+    telephone: "+971 568338318",
     address: {
       "@type": "PostalAddress",
       addressLocality: " Residence 1072, Al Muteena (Deira, Dubai) — Office 2A-09",

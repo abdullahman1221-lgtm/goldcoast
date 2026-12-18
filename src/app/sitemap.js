@@ -1,7 +1,7 @@
 // app/sitemap.js
 
 export default function sitemap() {
-  const baseUrl = "https://nylatravels.com";
+  const baseUrl = "https://goldcoasttourisms.com";
 
   return [
     {

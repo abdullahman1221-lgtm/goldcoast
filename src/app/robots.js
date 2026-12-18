@@ -13,8 +13,8 @@ export default function robots() {
       },
     ],
 
-    sitemap: "https://nylatravels.com/sitemap.xml",
+    sitemap: "https://goldcoasttourisms.com/sitemap.xml",
 
-    host: "https://nylatravels.com",
+    host: "https://goldcoasttourisms.com",
   };
 }
