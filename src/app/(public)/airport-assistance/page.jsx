@@ -116,7 +116,7 @@ export default function page() {
       <IncludedServices />
       <HowItWorks />
       <AssistanceFormSection />
-      <MdkalimMessage />
+      {/* <MdkalimMessage /> */}
       <Faq />
     </div>
   )

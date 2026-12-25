@@ -99,7 +99,7 @@ export default function AirportAssistanceForm({ onSubmit = submitAirportAssistan
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState("idle"); // idle | success | error
   const [statusMessage, setStatusMessage] = useState("");
-  const [assistancePopoverOpen, setAssistancePopoverOpen] = useState(false);
+  // const [assistancePopoverOpen, setAssistancePopoverOpen] = useState(false);
 
   const today = new Date().toISOString().split("T")[0];
 
@@ -114,22 +114,22 @@ export default function AirportAssistanceForm({ onSubmit = submitAirportAssistan
     }
   };
 
-  const toggleAssistanceType = (value) => {
-    setFormData((prev) => {
-      const alreadySelected = prev.assistanceTypes.includes(value);
-      const nextTypes = alreadySelected
-        ? prev.assistanceTypes.filter((item) => item !== value)
-        : [...prev.assistanceTypes, value];
-      return { ...prev, assistanceTypes: nextTypes };
-    });
-    if (errors.assistanceTypes) {
-      setErrors((prev) => {
-        const next = { ...prev };
-        delete next.assistanceTypes;
-        return next;
-      });
-    }
-  };
+  // const toggleAssistanceType = (value) => {
+  //   setFormData((prev) => {
+  //     const alreadySelected = prev.assistanceTypes.includes(value);
+  //     const nextTypes = alreadySelected
+  //       ? prev.assistanceTypes.filter((item) => item !== value)
+  //       : [...prev.assistanceTypes, value];
+  //     return { ...prev, assistanceTypes: nextTypes };
+  //   });
+  //   if (errors.assistanceTypes) {
+  //     setErrors((prev) => {
+  //       const next = { ...prev };
+  //       delete next.assistanceTypes;
+  //       return next;
+  //     });
+  //   }
+  // };
 
   const removeAssistanceType = (value) => {
     setFormData((prev) => ({
@@ -169,9 +169,9 @@ export default function AirportAssistanceForm({ onSubmit = submitAirportAssistan
       nextErrors.direction = "Select arrival or departure.";
     }
 
-    if (!formData.assistanceTypes.length) {
-      nextErrors.assistanceTypes = "Select at least one assistance type.";
-    }
+    // if (!formData.assistanceTypes.length) {
+    //   nextErrors.assistanceTypes = "Select at least one assistance type.";
+    // }
 
     if (!formData.travelDate) {
       nextErrors.travelDate = "Travel date is required.";
@@ -485,7 +485,7 @@ export default function AirportAssistanceForm({ onSubmit = submitAirportAssistan
             </div>
           </div>
 
-          <div className="space-y-2">
+          {/* <div className="space-y-2">
             <Label htmlFor="assistanceTypes" className="text-slate-700">
               Assistance Type
               <span className="ml-1 text-slate-400 font-normal">(select all that apply)</span>
@@ -572,7 +572,7 @@ export default function AirportAssistanceForm({ onSubmit = submitAirportAssistan
                 {errors.assistanceTypes}
               </p>
             )}
-          </div>
+          </div> */}
 
           <div className="space-y-2">
             <Label htmlFor="specialRequests" className="text-slate-700">
